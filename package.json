@@ -1,0 +1,24 @@
+{
+  "name": "taxer-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:chrome": "npx playwright test --project=chromium --headed",
+    "test:chrome:headless": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox --headed",
+    "test:firefox:headless": "npx playwright test --project=firefox",
+    "test:safari": "npx playwright test --project=webkit --headed",
+    "test:safari:headless": "npx playwright test --project=webkit",
+    "test:all": "npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
